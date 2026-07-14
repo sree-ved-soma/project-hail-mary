@@ -4,7 +4,7 @@ Designed, backtested, and deployed a fully automated intraday algorithmic tradin
 
 Strategy Development: Implemented an Opening Range Breakout (ORB) strategy trading exclusively on Tuesday, Wednesday, and Friday with a 1:1 risk-reward ratio, 2:30 PM signal cutoff, and 3:15 PM force close to avoid overnight risk.
 
-Backtesting: Backtested across 2 years of real market data via Kite Connect API covering 165 trades, achieving approximately 32.8% average annual return.
+Backtesting: Backtested across 2 years of real market data via Kite Connect API covering 165 trades, achieving approximately 35% average annual return.
 
 Deployment & Architecture: Deployed on DigitalOcean cloud server with a 10-second heartbeat loop, crash recovery system, lock file to prevent dual instances, Telegram real-time alerts, and nohup background execution.
 
